@@ -1,0 +1,32 @@
+/* Убираем стандартные отступы у страницы */
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden; /* Чтобы не было полос прокрутки */
+    background-color: #050505; /* Глубокий темный фон */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+/* Стили для заголовка */
+h1 {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%); /* Центрируем заголовок */
+    z-index: 10; /* Поднимаем текст над 3D графикой */
+    font-weight: 300;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    pointer-events: none; /* Чтобы текст не мешал кликать по 3D */
+    text-shadow: 0 0 10px rgba(0, 255, 238, 0.5); /* Мягкое свечение */
+}
+
+/* Контейнер для 3D графики */
+#canvas-container {
+    width: 100vw;
+    height: 100vh;
+    display: block;
+}
